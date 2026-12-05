@@ -40,17 +40,24 @@
 
     <h2>지원 형식</h2>
     <ul>
-      <li>한글 문서: HWP 5.0과 5.1, HWPX</li>
-      <li>DOCX, PPTX, XLSX, PDF</li>
-      <li>CSV, TSV, TXT, Markdown</li>
+      <li>한글 문서: HWP 5.0과 5.1(.hwp), HWPX(.hwpx)</li>
+      <li>오피스 및 PDF: DOCX, PPTX, Excel(XLSX, XLSM, XLS), PDF</li>
+      <li>텍스트 및 표: CSV, TSV, TXT, Markdown</li>
     </ul>
-    <p>HWP는 저장된 텍스트와 표의 값을 비교하며 서식과 그림은 비교하지 않습니다. HWPX와 XLSX는 텍스트와 단순한 표로만 이루어진 파일만 엽니다. 그림, 도형, 차트, 수식, 포함된 개체가 들어 있는 HWPX는 열 수 없습니다. 차트, 그림, 메모, 피벗 테이블, 병합된 셀, 숨긴 열, 다른 통합 문서 연결이 들어 있는 XLSX도 열 수 없습니다. 암호가 걸린 HWP와 HWPX, 배포용으로 보호된 HWP는 열 수 없습니다. 스캔한 PDF는 Mac 안에서 문자를 인식해 읽으며 8쪽까지 지원합니다. 추출 과정에서 내용이 빠질 수 있으니 중요한 검토에서는 원본 문서를 함께 확인하세요.</p>
+    <p>Excel(XLSX, XLSM, XLS)은 저장된 셀 값, 수식 원문, 병합 셀, 메모, 숨긴 시트·행·열을 비교하며, XLSX와 XLSM은 차트와 도형 텍스트도 읽습니다. XLSM의 VBA 매크로는 실행하지 않고 건너뛰며, 수식은 다시 계산하지 않습니다. 암호화된 파일, 피벗 테이블, OLE/ActiveX 개체, 다른 통합 문서 연결, Excel 4.0 매크로 시트는 열 수 없습니다. HWP 5.0과 5.1은 저장된 텍스트와 표의 값을 비교하며 서식과 그림은 비교하지 않습니다. HWPX는 텍스트와 단순한 표로만 이루어진 파일만 열며 그림, 도형, 차트, 수식, 포함된 개체, 중첩 표, 스크립트가 들어 있는 HWPX는 열 수 없습니다. 암호가 걸린 문서, 배포용 또는 DRM으로 보호된 HWP, HWP 3·4 형식은 열 수 없습니다. 스캔한 PDF는 Mac 안에서 문자를 인식해 읽으며 8쪽까지 지원합니다. 추출 과정에서 내용이 빠질 수 있으니 중요한 검토에서는 원본 문서를 함께 확인하세요.</p>
+
+    <h2>예제 문서</h2>
+    <p>비교할 문서가 없다면 아래 예제 계약서의 두 버전을 내려받아 비교해 보세요. 가상의 회사가 맺은 계약서이며 금액, 기한, 조건이 서로 다릅니다. 내려받은 문서는 내 문서와 같은 방식으로 분석하므로, 체험을 시작하지 않았다면 처음 비교할 때 30일 체험 안내가 열립니다.</p>
+    <ul>
+      <li><a href="/samples/loupe-sample-contract-ko-v1.docx">용역계약서 이전 버전(DOCX)</a></li>
+      <li><a href="/samples/loupe-sample-contract-ko-v2.docx">용역계약서 수정 버전(DOCX)</a></li>
+    </ul>
 
     <h2>필요한 환경</h2>
     <p>Apple silicon Mac과 macOS 26.4 이상이 필요합니다. AI 설명은 Apple Intelligence를 쓸 수 있는 Mac에서만 동작하며, 쓸 수 없는 Mac에서도 비교와 원문 근거 확인은 그대로 쓸 수 있습니다.</p>
 
     <h2>운영자</h2>
-    <p>스타리스튜디오(StarryStudio)</p>
+    <p>스타리스튜디오(StarryStudio, 대표 오치성)</p>
   </section>
 
   <hr>
@@ -73,17 +80,24 @@
 
     <h2>Supported files</h2>
     <ul>
-      <li>Korean documents: HWP 5.0 and 5.1, HWPX</li>
-      <li>DOCX, PPTX, XLSX, PDF</li>
-      <li>CSV, TSV, TXT, Markdown</li>
+      <li>Korean documents: HWP 5.0 and 5.1 (.hwp), HWPX (.hwpx)</li>
+      <li>Office and PDF: DOCX, PPTX, Excel (XLSX, XLSM, XLS), PDF</li>
+      <li>Text and delimited: CSV, TSV, TXT, Markdown</li>
     </ul>
-    <p>For HWP, Loupe compares stored text and table values and ignores formatting and images. HWPX and XLSX support is narrower: Loupe opens only files made of text and plain tables. An HWPX file that contains pictures, drawings, charts, equations, or embedded objects is not opened. An XLSX file that contains charts, pictures, comments, pivot tables, merged cells, hidden columns, or links to other workbooks is not opened. Password-protected HWP and HWPX files and distribution-locked HWP files cannot be opened. Scanned PDF pages are read with on-device text recognition, up to 8 pages. Extraction can miss content, so inspect the original documents for consequential reviews.</p>
+    <p>For Excel (XLSX, XLSM, and XLS), Loupe compares saved cell values, formula source, merged cells, comments/notes, and hidden sheets, rows, and columns; XLSX and XLSM also extract charts and drawing text. VBA macros in XLSM files are ignored and never executed, and Loupe does not recalculate formulas. Encrypted workbooks, pivot tables, OLE/ActiveX objects, external workbook links, and Excel 4.0 macro sheets are not opened. For HWP 5.0 and 5.1, Loupe compares stored text and table values and ignores formatting and images. HWPX support covers text and plain tables; HWPX files containing pictures, drawings, charts, equations, embedded objects, nested tables, or scripts are not opened. Password-protected files, distribution-locked or DRM-protected HWP files, and HWP 3/4 files cannot be opened. Scanned PDF pages are read with on-device text recognition, up to 8 pages. Extraction can miss content, so inspect the original documents for consequential reviews.</p>
+
+    <h2>Sample documents</h2>
+    <p>If you have no documents to compare, download the two versions of this sample agreement and compare them. The companies are fictional, and the versions differ in amounts, dates, and terms. Loupe analyzes downloaded files the same way as your own documents, so if you have not started the trial, the first comparison opens the 30-day trial prompt.</p>
+    <ul>
+      <li><a href="/samples/loupe-sample-agreement-v1.docx">Services Agreement, previous version (DOCX)</a></li>
+      <li><a href="/samples/loupe-sample-agreement-v2.docx">Services Agreement, updated version (DOCX)</a></li>
+    </ul>
 
     <h2>Requirements</h2>
     <p>An Apple silicon Mac with macOS 26.4 or later. AI explanations work only on Macs where Apple Intelligence is available; comparison and source evidence work without it.</p>
 
     <h2>Operator</h2>
-    <p>StarryStudio</p>
+    <p>StarryStudio (Operated by Chisung Oh)</p>
   </section>
 </main>
 </body>
